@@ -2,7 +2,7 @@ Create Root CA (once)
 =====================
 
 ```bash
-dd if=/dev/urandom of=~/.rnd bs=256 count=1 # run once. init your .rnd
+dd if=/dev/urandom of=~/.rnd bs=256 count=1 # init .rnd
 mkdir ~/.swcert/ca -p
 mkdir ~/.swcert/cert/list.d -p
 ```
