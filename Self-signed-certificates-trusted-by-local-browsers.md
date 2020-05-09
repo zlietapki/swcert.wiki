@@ -174,7 +174,7 @@ openssl x509 -req -extfile <(printf "subjectAltName=DNS:my.lan,DNS:*.my.lan,DNS:
 ### Check key
 
 ```bash
-openssl rsa -check < swcert.key
+openssl rsa -check < ~/.swcert/ca/swcert_CA.key
 ```
 
 ### View CSR Cerificate Request
@@ -210,7 +210,7 @@ openssl x509 -inform der -outform pem < cert.der.crt > cert.pem.crt
 ### Verify Certificate was signed by CA
 
 ```bash
-openssl verify -verbose -CAfile zloy_CA.crt my_lan.crt
+openssl verify -verbose -CAfile ~/.swcert/ca/swcert_CA.crt ~/.swcert/cert/swcert.crt
 ```
 
 Linux stuff
