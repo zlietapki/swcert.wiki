@@ -168,10 +168,10 @@ Up to 2000 domains can be added to one cert
 openssl x509 -req -extfile <(printf "subjectAltName=DNS:my.lan,DNS:*.my.lan,DNS:myother.lan") -CAcreateserial -days 10000 -CA ~/.swcert/ca/swcert_CA.crt -CAkey ~/.swcert/ca/swcert_CA.key < ~/.swcert/cert/swcert.csr > ~/.swcert/cert/swcert.crt
 ```
 
-`<` can be changed to `-in`  
-`>` can be changed to `-out`  
-
 ### Check key
+
+`<` equals to `-in`  
+`>` equals to `-out`  
 
 ```bash
 openssl rsa -check < ~/.swcert/ca/swcert_CA.key
