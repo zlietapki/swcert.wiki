@@ -47,7 +47,7 @@ END
 source import_ca_browsers.sh
 ```
 
-### Manual (Windows with virualbox Linux inside)
+### Manual (or Windows with virualbox Linux inside)
 
 Chrome  
 
