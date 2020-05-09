@@ -1,14 +1,8 @@
-SSL Ubuntu >=18.04 (openssl 1.1.1)
-================================
-
-```bash
-dd if=/dev/urandom of=~/.rnd bs=256 count=1 # run once. init your .rnd
-```
-
 Create Root CA (once)
 =====================
 
 ```bash
+dd if=/dev/urandom of=~/.rnd bs=256 count=1 # run once. init your .rnd
 mkdir ~/.swcert/ca -p
 mkdir ~/.swcert/cert/list.d -p
 ```
