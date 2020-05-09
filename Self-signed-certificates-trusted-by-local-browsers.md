@@ -159,7 +159,7 @@ File extensions
 openssl
 -------
 
-### Multi domains and wildcard
+### Wildcard domains
 
 It is possible to create multi domain cert and use wildcards  
 Up to 2000 domains can be added to one cert  
