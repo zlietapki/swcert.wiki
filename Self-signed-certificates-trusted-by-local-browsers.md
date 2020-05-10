@@ -102,16 +102,16 @@ Install cert to Nginx
 =====================
 
 ```bash
-sudo mkdir /etc/nginx/ssl -p
-sudo cp ~/.swcert/cert/swcert.key /etc/nginx/ssl/
-sudo cp ~/.swcert/cert/swcert.crt /etc/nginx/ssl/
+sudo mkdir /etc/swcert -p
+sudo cp ~/.swcert/cert/swcert.key /etc/swcert/
+sudo cp ~/.swcert/cert/swcert.crt /etc/swcert/
 ```
 
 ```bash
 # sudo nano /etc/nginx/sites-enabled/default
 listen 443 ssl http2;
-ssl_certificate_key /etc/nginx/ssl/swcert.key;
-ssl_certificate /etc/nginx/ssl/swcert.crt;
+ssl_certificate_key /etc/swcert/swcert.key;
+ssl_certificate /etc/swcert/swcert.crt;
 ```
 
 ```bash
